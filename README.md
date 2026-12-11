@@ -1,2 +1,2 @@
 # new-personal-website
-Updated personal website using React framework
+Updated personal website using React TypeScript framework
